@@ -1,8 +1,8 @@
 left_links:
   - name: About
     link: /about/
-  - name: Blog
-    link: /blog/
+  - name: FAQ
+    link: /faq/
   - name: Contact
     link: /contact/
 
@@ -20,7 +20,3 @@ right_links:
   - name: Google Reviews
     link: https://share.google/Y6s06soKlqdZ5yuNK
     new_window: true
-
-  - name: RSS
-    link: /feed.xml
-    social_icon: RSS
