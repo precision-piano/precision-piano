@@ -53,8 +53,8 @@ image: /images/website_regulation_picture.jpg
 
 		</div>
 
-		<div class="about-photo photo-placeholder">
-			<span>Photo</span>
+		<div class="about-photo">
+			<img src="{{ site.baseurl }}/images/FrankWillLandscapeStyBRebuild.jpeg" alt="Frank Fischer and Will Borchard smiling beside a grand piano in the Precision Piano shop" width="1599" height="1057" decoding="async">
 		</div>
 
 	</div>
@@ -95,9 +95,7 @@ image: /images/website_regulation_picture.jpg
 
 		<div class="image image-flex about-image">
 
-			<div class="photo-placeholder">
-				<span>Photo</span>
-			</div>
+			<img src="{{ site.baseurl }}/images/BluthnerTuning.jpeg" alt="Tuning a Blüthner grand piano with a tuning lever" width="1600" height="1200" loading="lazy" decoding="async">
 
 		</div>
 
@@ -172,9 +170,7 @@ image: /images/website_regulation_picture.jpg
 
 		<div class="image image-flex about-image">
 
-			<div class="photo-placeholder">
-				<span>Photo</span>
-			</div>
+			<img class="portrait" src="{{ site.baseurl }}/images/NBSS-2026-059.jpg" alt="Will Borchard standing beside a grand piano at North Bennet Street School" width="1064" height="1600" loading="lazy" decoding="async">
 
 		</div>
 
@@ -249,9 +245,7 @@ image: /images/website_regulation_picture.jpg
 
 		<div class="image image-flex about-image">
 
-			<div class="photo-placeholder">
-				<span>Photo</span>
-			</div>
+			<img src="{{ site.baseurl }}/images/PianoMoveTruckBed.JPG" alt="A piano strapped onto a pickup truck beside a ramp during a piano move" width="1600" height="1200" loading="lazy" decoding="async">
 
 		</div>
 
@@ -278,16 +272,16 @@ image: /images/website_regulation_picture.jpg
 
 		<div class="photo-gallery">
 
-			<div class="gallery-photo photo-placeholder">
-				<span>Photo</span>
+			<div class="gallery-photo">
+				<img src="{{ site.baseurl }}/images/GlossyBoard.JPG" alt="Refinished soundboard and bridge of a grand piano" width="1600" height="1200" loading="lazy" decoding="async">
 			</div>
 
-			<div class="gallery-photo photo-placeholder">
-				<span>Photo</span>
+			<div class="gallery-photo">
+				<img src="{{ site.baseurl }}/images/PlateRefinishedReady.JPG" alt="Refinished gold plate of a grand piano ready for reassembly" width="1600" height="1200" loading="lazy" decoding="async">
 			</div>
 
-			<div class="gallery-photo photo-placeholder">
-				<span>Photo</span>
+			<div class="gallery-photo">
+				<img src="{{ site.baseurl }}/images/Screwstringer.JPG" alt="Mason &amp; Hamlin piano action and hammers" width="1600" height="1200" loading="lazy" decoding="async">
 			</div>
 
 		</div>
@@ -426,6 +420,26 @@ image: /images/website_regulation_picture.jpg
 	color: inherit;
 }
 
+.about-photo img,
+.about-image img {
+	display: block;
+	width: 100%;
+	height: auto;
+	max-height: 560px;
+	object-fit: cover;
+}
+
+.about-image img.portrait {
+	object-position: center 20%;
+}
+
+.gallery-photo img {
+	display: block;
+	width: 100%;
+	height: 300px;
+	object-fit: cover;
+}
+
 @media (max-width: 800px) {
 
 	.about-intro .container {
@@ -442,6 +456,10 @@ image: /images/website_regulation_picture.jpg
 
 	.gallery-photo {
 		min-height: 260px;
+	}
+
+	.gallery-photo img {
+		height: 260px;
 	}
 
 }
