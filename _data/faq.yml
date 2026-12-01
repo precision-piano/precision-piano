@@ -1,60 +1,60 @@
-# Frequently asked questions shown on /faq/
-# To add a question, copy one "- question / answer" pair.
+# Questions shown on /faq/
+# To add one, copy a "- question / answer" pair.
 # Answers can use Markdown (links, **bold**, lists).
 
 - question: How often should I have my piano tuned?
   answer: |
-    We recommend tuning your piano twice a year: once as the heat comes on in the fall and once as it goes off in the spring. Those are the two points when humidity swings the most, so they are also when a piano is most likely to have drifted from pitch.
+    Twice a year: once when the heat comes on in the fall, and once when it goes off in the spring. Those are the biggest humidity swings, so that's when pianos drift most.
 
-    If you are not sure where your piano stands, we are happy to take a look and let you know what it needs.
+    Not sure where yours stands? We'll take a look.
 
 - question: Why does my piano go out of tune?
   answer: |
-    Changes in humidity and temperature cause the wooden soundboard to expand and contract, which changes the tension on the strings and pulls them away from pitch. A piano carries roughly 20 tons of string tension, so even small shifts add up, and this happens even when nobody is playing it.
+    Humidity and temperature changes make the wooden soundboard swell and shrink. That changes string tension and pulls the strings off pitch. A piano carries about 20 tons of tension, so small shifts add up, even if nobody plays it.
 
-    Tuning is regular maintenance, much like changing the oil in a car. A piano that is tuned consistently holds its pitch far better than one left for years between visits.
+    A piano tuned regularly holds pitch much better than one left for years.
 
 - question: What can I do to help my piano stay in tune?
   answer: |
-    Keep the piano away from direct sunlight and heating vents, and try to avoid big swings in humidity. How often and how hard the piano is played, along with the age and condition of its tuning pins and pinblock, also affect how well it holds a tuning.
+    Keep it away from direct sunlight and heating vents, and avoid big humidity swings. How much it's played and the age of the tuning pins and pinblock also matter.
 
 - question: What is the difference between tuning, repair, regulation and voicing?
   answer: |
     - **Tuning** sets the pitch of every string.
-    - **Repair** addresses mechanical problems and worn components.
-    - **Regulation** brings the action into precise adjustment for consistency, responsiveness and control.
-    - **Voicing** refines the character and balance of the piano's tone.
+    - **Repair** fixes mechanical problems and worn parts.
+    - **Regulation** adjusts the action so it responds evenly.
+    - **Voicing** adjusts the tone.
 
-    At each appointment we look beyond the immediate reason for the visit, and if regulation, voicing or repair would improve your piano, we explain the options clearly so you can decide.
+    If regulation, voicing or repair would help your piano, we'll tell you.
 
 - question: What kinds of pianos do you work on?
   answer: |
-    We tune and service upright and grand pianos in homes, studios, churches, schools, halls and other musical spaces. We work extensively with fine instruments from Steinway & Sons, Mason & Hamlin, Yamaha, Bechstein, Blüthner, Chickering and Baldwin, along with many other makes and models.
+    Upright and grand pianos in homes, studios, churches, schools and halls. We often work on Steinway & Sons, Mason & Hamlin, Yamaha, Bechstein, Blüthner, Chickering and Baldwin, and many other makes.
 
 - question: What areas do you serve?
   answer: |
-    We serve Midcoast and Downeast Maine. If you are not sure whether you are in our area, call or text us and we will let you know.
+    Midcoast and Downeast Maine. Not sure if you're in range? Call or text.
 
 - question: Can you evaluate a piano before I buy it?
   answer: |
-    Yes. An evaluation helps you understand a piano's condition, any potential problems and its future maintenance needs, so you can make an informed decision before you commit to a purchase or to significant work. It is also a good option if you are wondering what your current piano needs.
+    Yes. We'll tell you its condition, any problems, and what it will need, before you buy or commit to major work. We can also evaluate the piano you already have.
 
 - question: Is my piano worth restoring?
   answer: |
-    We evaluate each instrument individually, taking into account its condition, history, construction and musical potential, and then discuss what level of restoration, if any, makes sense for the piano and your goals. Depending on the piano, a restoration can include rebuilding the action, restoring or replacing the soundboard and bridges, restringing, pinblock work, dampers and pedals, refinishing, and complete regulation and voicing. You can read more on our [restoration page](/restoration/).
+    We look at its condition, history, construction and potential, then tell you what level of restoration, if any, makes sense. See our [restoration page](/restoration/).
 
 - question: What qualifications do you have?
   answer: |
-    Frank Fischer graduated from the North Bennet Street School Piano Technology program in Boston, and Will Borchard, who joined Precision Piano in 2026, graduated from the same program. We are Registered Piano Technicians through the Piano Technicians Guild, and we are certified technicians for Steinway Spirio pianos. Learn more on our [About page](/about/).
+    Frank Fischer and Will Borchard both graduated from the North Bennet Street School piano technology program in Boston. We are Registered Piano Technicians through the Piano Technicians Guild, and certified Steinway Spirio technicians. More on our [About page](/about/).
 
 - question: Do you move pianos?
   answer: |
-    Yes. Wally is our dedicated piano mover, and he takes the time to work out the safest way to move your instrument, whether that means stairs, a steep incline, a tight doorway or other challenging access.
+    Yes. Wally is our piano mover. He works out the safest way to move your piano, whether that means stairs, a steep incline or a tight doorway.
 
 - question: How should I prepare for a piano move?
   answer: |
-    It helps if you can tell us what the route looks like from the entrance of the home all the way to where the piano will end up, including any steps, doorways and thresholds. A few photos are even better. Piano moving takes specialized equipment and experience with the instrument's balance points, so we recommend leaving the heavy lifting to professionals rather than a couple of friends and a furniture dolly.
+    Tell us the route from the entrance to where the piano will end up, including steps, doorways and thresholds. Photos help. Moving a piano takes special equipment and experience, so leave the lifting to us.
 
 - question: How do I schedule service or ask a question?
   answer: |
-    Call or text us at [423-443-1678](tel:+14234431678), or send a message through our [contact page](/contact/).
+    Call or text [423-443-1678](tel:+14234431678), or use the [contact page](/contact/).
