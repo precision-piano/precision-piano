@@ -1,7 +1,17 @@
 ---
+layout: null
 title: Redirecting
 sitemap: false
 ---
-<meta http-equiv="refresh" content="0; url=/faq/">
-<link rel="canonical" href="/faq/">
-<p>This page has moved to the <a href="/faq/">FAQ</a>.</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>Moved to the FAQ | Precision Piano</title>
+	<meta http-equiv="refresh" content="0; url={{ site.baseurl }}/faq/">
+	<link rel="canonical" href="{{ site.url }}{{ site.baseurl }}/faq/">
+</head>
+<body>
+	<p>This page has moved to the <a href="{{ site.baseurl }}/faq/">FAQ</a>.</p>
+</body>
+</html>

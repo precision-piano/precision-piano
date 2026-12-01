@@ -4,7 +4,7 @@ date: 2026-02-03
 description: General guidance on tuning frequency for home and institutional pianos.
 categories:
   - maintenance
-image: https://placehold.co/2000x1322?text=Piano+keys
+image: /images/website_regulation_picture.jpg
 author_staff_member: will
 ---
 We recommend tuning your piano twice a year, once as the heat comes on in the fall and once as it goes off in the spring. Pianos go out of tune because of humidity changes. Those are the two points where humidity swings the most, so they're also when a piano is most likely to have drifted from pitch.

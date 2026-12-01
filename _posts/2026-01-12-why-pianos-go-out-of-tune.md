@@ -4,7 +4,7 @@ date: 2026-01-12
 description: A look at why pianos drift out of tune over time, even if nobody's touched them.
 categories:
   - tuning
-image: https://placehold.co/2000x1322?text=Piano+strings+close-up
+image: /images/website_regulation_picture.jpg
 author_staff_member: frank
 ---
 A piano holds roughly 20 tons of string tension across its frame, and that tension is constantly shifting the pitch of every string, even when the piano just sits in a room. Changes in humidity and temperature cause the wooden soundboard to expand and contract, which changes the tension on the strings and pulls them away from pitch.

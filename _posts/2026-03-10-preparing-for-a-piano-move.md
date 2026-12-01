@@ -4,7 +4,7 @@ date: 2026-03-10
 description: What to know before moving a piano, and why it's worth hiring specialists.
 categories:
   - moving
-image: https://placehold.co/2000x1322?text=Movers+with+piano
+image: /images/PianoMoversTruck.jpg
 author_staff_member: frank
 ---
 A piano isn't just heavy, it's an oddly balanced, delicate instrument built from thousands of parts under high tension. Moving one without the right equipment and technique risks damage to the case, the action, or the people carrying it.
