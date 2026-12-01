@@ -1,0 +1,153 @@
+---
+title: Piano FAQ | Tuning, Repair, Restoration & Moving in Maine
+description: Answers to common questions about piano tuning, repair, regulation, voicing, restoration and moving from Precision Piano in Midcoast and Downeast Maine.
+image: /images/website_regulation_picture.jpg
+---
+
+<section class="hero" style="background-image: url({% include relative-src.html src=page.image %})">
+	<div class="inner-hero text-container">
+		<div class="hero-text-container">
+			<h1 class="editable">Frequently Asked Questions</h1>
+			<p class="subtext editable">Answers about piano tuning, care, restoration and moving.</p>
+			<div class="cta button alt">
+				<a href="tel:+14234431678">Call or Text 423-443-1678</a>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="pad faq-section">
+	<div class="text-container">
+
+		<p class="editor-link">
+			<a href="cloudcannon:collections/_data/faq.yml" class="btn"><strong>&#9998;</strong> Edit FAQ</a>
+		</p>
+
+		<div class="faq-list">
+			{% for item in site.data.faq %}
+				<details class="faq-item">
+					<summary>{{ item.question }}</summary>
+					<div class="faq-answer">
+						{{ item.answer | markdownify }}
+					</div>
+				</details>
+			{% endfor %}
+		</div>
+
+		<div class="faq-contact">
+			<h2>Still Have a Question?</h2>
+			<p>Call or text us and we will be glad to help.</p>
+			<div class="cta button center-text">
+				<a href="{{ site.baseurl }}/contact/">Contact Us</a>
+			</div>
+		</div>
+
+	</div>
+</section>
+
+<!-- FAQ structured data so search engines can show these questions -->
+<script type="application/ld+json">
+{
+	"@context": "https://schema.org",
+	"@type": "FAQPage",
+	"mainEntity": [
+		{% for item in site.data.faq %}
+		{
+			"@type": "Question",
+			"name": {{ item.question | jsonify }},
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": {{ item.answer | markdownify | strip_html | strip_newlines | jsonify }}
+			}
+		}{% unless forloop.last %},{% endunless %}
+		{% endfor %}
+	]
+}
+</script>
+
+<style>
+	.faq-list {
+		margin-bottom: 60px;
+	}
+
+	.faq-item {
+		border-bottom: 1px solid #e3e3e3;
+	}
+
+	.faq-item:first-child {
+		border-top: 1px solid #e3e3e3;
+	}
+
+	.faq-item summary {
+		cursor: pointer;
+		list-style: none;
+		position: relative;
+		padding: 22px 50px 22px 4px;
+		font-family: 'Lato', sans-serif;
+		font-size: 1.3em;
+		line-height: 1.4em;
+		color: #1c2530;
+	}
+
+	/* Hide the browser's default triangle */
+	.faq-item summary::-webkit-details-marker {
+		display: none;
+	}
+
+	/* Plus / minus indicator */
+	.faq-item summary::after {
+		content: "+";
+		position: absolute;
+		right: 8px;
+		top: 50%;
+		transform: translateY(-50%);
+		font-size: 1.6em;
+		font-weight: 300;
+		color: #b8862c;
+		transition: transform 0.2s ease;
+	}
+
+	.faq-item[open] summary::after {
+		content: "\2212";
+	}
+
+	.faq-item summary:hover {
+		color: #96692a;
+	}
+
+	.faq-item summary:focus-visible {
+		outline: 2px solid #b8862c;
+		outline-offset: 2px;
+	}
+
+	.faq-answer {
+		padding: 0 4px 12px;
+	}
+
+	.faq-answer p,
+	.faq-answer ul {
+		font-size: 1.15em;
+		line-height: 1.7em;
+		margin-bottom: 16px;
+	}
+
+	.faq-answer ul {
+		padding-left: 24px;
+	}
+
+	.faq-contact {
+		text-align: center;
+	}
+
+	.faq-contact h2 {
+		font-size: 2.2em;
+		margin-bottom: 10px;
+	}
+
+	@media (max-width: 600px) {
+		.faq-item summary {
+			font-size: 1.15em;
+			padding-right: 40px;
+		}
+	}
+</style>
