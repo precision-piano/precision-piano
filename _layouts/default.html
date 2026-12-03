@@ -6,6 +6,7 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 
 		{% seo %}
+		{% if page.noindex %}<meta name="robots" content="noindex, follow">{% endif %}
 		{% feed_meta %}
 
 		<link rel="apple-touch-icon" href="{{ site.baseurl }}/apple-touch-icon.png">
@@ -28,6 +29,17 @@
 			"telephone": "+14234431678",
 			"description": "Piano tuning, repair, restoration and moving in Midcoast and Downeast Maine.",
 			"image": "{{ site.url }}/images/FrankWillLandscapeStyBRebuild.jpeg",
+			"logo": "{{ site.url }}/siteicon.png",
+			"foundingDate": "1984",
+			"founder": {
+				"@type": "Person",
+				"name": "Frank Fischer"
+			},
+			"address": {
+				"@type": "PostalAddress",
+				"addressRegion": "ME",
+				"addressCountry": "US"
+			},
 			"sameAs": [
 				"https://www.facebook.com/profile.php?id=61593185802673",
 				"https://www.instagram.com/precisionpianomaine/"
@@ -40,7 +52,14 @@
 				{
 					"@type": "AdministrativeArea",
 					"name": "Downeast Maine"
-				}
+				},
+				{ "@type": "City", "name": "Belfast" },
+				{ "@type": "City", "name": "Camden" },
+				{ "@type": "City", "name": "Rockland" },
+				{ "@type": "City", "name": "Blue Hill" },
+				{ "@type": "City", "name": "Ellsworth" },
+				{ "@type": "City", "name": "Bar Harbor" },
+				{ "@type": "City", "name": "Bangor" }
 			],
 			"knowsAbout": [
 				"Piano tuning",
